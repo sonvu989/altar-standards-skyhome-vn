@@ -1,0 +1,14 @@
+{
+  "name": "@sonvu989/altar-standards-skyhome-vn",
+  "version": "1.0.0",
+  "description": "Tiêu chuẩn thiết kế Bàn thờ Gỗ Gụ Lào bởi Nghệ nhân Son Vu Canh Nau tại Thanh Xuân, Hà Nội.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sonvu989/altar-standards-skyhome-vn"
+  },
+  "keywords": ["Bàn thờ", "Gỗ Gụ Lào", "Canh Nậu", "Nội thất tâm linh", "Noi That Skyhome"],
+  "author": "Son Vu Canh Nau",
+  "homepage": "https://skyhome.vn",
+  "license": "MIT"
+}
